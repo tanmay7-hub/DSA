@@ -323,6 +323,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/tanmay7-hub/DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/tanmay7-hub/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/tanmay7-hub/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/tanmay7-hub/DSA/tree/master/0055-jump-game) |
@@ -503,6 +504,7 @@
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/tanmay7-hub/DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/tanmay7-hub/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/tanmay7-hub/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/tanmay7-hub/DSA/tree/master/0049-group-anagrams) |
@@ -892,6 +894,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/tanmay7-hub/DSA/tree/master/0010-regular-expression-matching) |
 | [0486-predict-the-winner](https://github.com/tanmay7-hub/DSA/tree/master/0486-predict-the-winner) |
 | [1922-count-good-numbers](https://github.com/tanmay7-hub/DSA/tree/master/1922-count-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/tanmay7-hub/DSA/tree/master/3483-unique-3-digit-even-numbers) |
