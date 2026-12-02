@@ -1,27 +1,22 @@
 class Solution {
 public:
-    long long dp[100001][3][2];
-    long long solve(int idx , int left_transaction , bool buy , vector<int>& prices){
-        if(left_transaction == 0) return 0;
-        if(idx == prices.size()){
-             return buy ? 0 : INT_MIN;
-        }
-
-        if(dp[idx][left_transaction][buy] != -1)return dp[idx][left_transaction][buy];
-
-        long long not_take = solve(idx + 1 , left_transaction , buy , prices);
-        long long take = 0;
-
-        if(buy == 1){
-           take = -prices[idx] + solve(idx + 1 , left_transaction , 0 , prices);
-        }else{
-           take = +prices[idx] + solve(idx + 1 , left_transaction - 1 , 1 , prices);
-        }
-        
-        return dp[idx][left_transaction][buy] = max(take , not_take);
-    }
     int maxProfit(vector<int>& prices) {
-        memset(dp , -1 , sizeof(dp));
-        return solve(0 , 2 , 1 , prices); 
+        long long buy1 = LLONG_MIN / 2;
+        long long sell1 = 0;
+
+        long long buy2 = LLONG_MIN / 2;
+        long long sell2 = 0;
+
+        for (int price : prices) {
+            buy1 = max(buy1 , -1LL * price);
+
+            sell1 = max(sell1 , price + buy1);
+
+            buy2  = max(buy2  , sell1 - price);
+
+            sell2 = max(sell2 , buy2 + price);
+        }
+
+        return sell2;
     }
 };
