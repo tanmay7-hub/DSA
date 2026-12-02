@@ -334,6 +334,7 @@
 | [0097-interleaving-string](https://github.com/tanmay7-hub/DSA/tree/master/0097-interleaving-string) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanmay7-hub/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/tanmay7-hub/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0132-palindrome-partitioning-ii](https://github.com/tanmay7-hub/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tanmay7-hub/DSA/tree/master/0139-word-break) |
 | [0221-maximal-square](https://github.com/tanmay7-hub/DSA/tree/master/0221-maximal-square) |
 | [0313-super-ugly-number](https://github.com/tanmay7-hub/DSA/tree/master/0313-super-ugly-number) |
@@ -514,6 +515,7 @@
 | [0091-decode-ways](https://github.com/tanmay7-hub/DSA/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/tanmay7-hub/DSA/tree/master/0097-interleaving-string) |
 | [0127-word-ladder](https://github.com/tanmay7-hub/DSA/tree/master/0127-word-ladder) |
+| [0132-palindrome-partitioning-ii](https://github.com/tanmay7-hub/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tanmay7-hub/DSA/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/tanmay7-hub/DSA/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/tanmay7-hub/DSA/tree/master/0290-word-pattern) |
