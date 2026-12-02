@@ -35,19 +35,23 @@ public:
         for(const auto &edge : pairs){
             unite(edge[0] , edge[1]);
         }
-        using minHeap = priority_queue<char , vector<char> , greater<char>> ;
-        vector<minHeap> coll;
+        // using minHeap = priority_queue<char , vector<char> , greater<char>> ;
+        vector<string> coll;
         coll.resize(n);
 
         for(int i = 0 ; i < par.size() ; i++ ){
             int root = find(i);
-            coll[root].push(s[i]);
+            coll[root].push_back(s[i]);
+        }
+
+        for(auto &str :coll ){
+            sort(str.rbegin() , str.rend());
         }
 
         for(int i = 0 ; i < s.size() ; i++ ){
             int root = find(i);
-            s[i] = coll[root].top();
-            coll[root].pop();
+            s[i] = coll[root].back();
+            coll[root].pop_back();
         }
         return s;     
     }
