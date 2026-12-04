@@ -207,6 +207,7 @@
 | [0139-word-break](https://github.com/tanmay7-hub/DSA/tree/master/0139-word-break) |
 | [0221-maximal-square](https://github.com/tanmay7-hub/DSA/tree/master/0221-maximal-square) |
 | [0260-single-number-iii](https://github.com/tanmay7-hub/DSA/tree/master/0260-single-number-iii) |
+| [0312-burst-balloons](https://github.com/tanmay7-hub/DSA/tree/master/0312-burst-balloons) |
 | [0313-super-ugly-number](https://github.com/tanmay7-hub/DSA/tree/master/0313-super-ugly-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/tanmay7-hub/DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/tanmay7-hub/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -341,6 +342,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/tanmay7-hub/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tanmay7-hub/DSA/tree/master/0139-word-break) |
 | [0221-maximal-square](https://github.com/tanmay7-hub/DSA/tree/master/0221-maximal-square) |
+| [0312-burst-balloons](https://github.com/tanmay7-hub/DSA/tree/master/0312-burst-balloons) |
 | [0313-super-ugly-number](https://github.com/tanmay7-hub/DSA/tree/master/0313-super-ugly-number) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/tanmay7-hub/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0343-integer-break](https://github.com/tanmay7-hub/DSA/tree/master/0343-integer-break) |
