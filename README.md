@@ -7,6 +7,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/tanmay7-hub/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0332-reconstruct-itinerary](https://github.com/tanmay7-hub/DSA/tree/master/0332-reconstruct-itinerary) |
 | [0399-evaluate-division](https://github.com/tanmay7-hub/DSA/tree/master/0399-evaluate-division) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [0514-freedom-trail](https://github.com/tanmay7-hub/DSA/tree/master/0514-freedom-trail) |
 | [0778-swim-in-rising-water](https://github.com/tanmay7-hub/DSA/tree/master/0778-swim-in-rising-water) |
 | [0797-all-paths-from-source-to-target](https://github.com/tanmay7-hub/DSA/tree/master/0797-all-paths-from-source-to-target) |
@@ -219,6 +220,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/tanmay7-hub/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tanmay7-hub/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/tanmay7-hub/DSA/tree/master/0456-132-pattern) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [0486-predict-the-winner](https://github.com/tanmay7-hub/DSA/tree/master/0486-predict-the-winner) |
 | [0526-beautiful-arrangement](https://github.com/tanmay7-hub/DSA/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/tanmay7-hub/DSA/tree/master/0542-01-matrix) |
@@ -353,6 +355,7 @@
 | [0354-russian-doll-envelopes](https://github.com/tanmay7-hub/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0403-frog-jump](https://github.com/tanmay7-hub/DSA/tree/master/0403-frog-jump) |
 | [0466-count-the-repetitions](https://github.com/tanmay7-hub/DSA/tree/master/0466-count-the-repetitions) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [0486-predict-the-winner](https://github.com/tanmay7-hub/DSA/tree/master/0486-predict-the-winner) |
 | [0514-freedom-trail](https://github.com/tanmay7-hub/DSA/tree/master/0514-freedom-trail) |
 | [0526-beautiful-arrangement](https://github.com/tanmay7-hub/DSA/tree/master/0526-beautiful-arrangement) |
@@ -454,6 +457,7 @@
 | [0049-group-anagrams](https://github.com/tanmay7-hub/DSA/tree/master/0049-group-anagrams) |
 | [0332-reconstruct-itinerary](https://github.com/tanmay7-hub/DSA/tree/master/0332-reconstruct-itinerary) |
 | [0354-russian-doll-envelopes](https://github.com/tanmay7-hub/DSA/tree/master/0354-russian-doll-envelopes) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay7-hub/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/tanmay7-hub/DSA/tree/master/0645-set-mismatch) |
 | [0976-largest-perimeter-triangle](https://github.com/tanmay7-hub/DSA/tree/master/0976-largest-perimeter-triangle) |
@@ -542,6 +546,7 @@
 | [0399-evaluate-division](https://github.com/tanmay7-hub/DSA/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/tanmay7-hub/DSA/tree/master/0433-minimum-genetic-mutation) |
 | [0466-count-the-repetitions](https://github.com/tanmay7-hub/DSA/tree/master/0466-count-the-repetitions) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [0514-freedom-trail](https://github.com/tanmay7-hub/DSA/tree/master/0514-freedom-trail) |
 | [0647-palindromic-substrings](https://github.com/tanmay7-hub/DSA/tree/master/0647-palindromic-substrings) |
 | [0664-strange-printer](https://github.com/tanmay7-hub/DSA/tree/master/0664-strange-printer) |
@@ -739,6 +744,7 @@
 | ------- |
 | [0139-word-break](https://github.com/tanmay7-hub/DSA/tree/master/0139-word-break) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/tanmay7-hub/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0472-concatenated-words](https://github.com/tanmay7-hub/DSA/tree/master/0472-concatenated-words) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/tanmay7-hub/DSA/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [2707-extra-characters-in-a-string](https://github.com/tanmay7-hub/DSA/tree/master/2707-extra-characters-in-a-string) |
 ## Heap (Priority Queue)
