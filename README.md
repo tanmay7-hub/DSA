@@ -352,6 +352,7 @@
 | [0343-integer-break](https://github.com/tanmay7-hub/DSA/tree/master/0343-integer-break) |
 | [0354-russian-doll-envelopes](https://github.com/tanmay7-hub/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0403-frog-jump](https://github.com/tanmay7-hub/DSA/tree/master/0403-frog-jump) |
+| [0466-count-the-repetitions](https://github.com/tanmay7-hub/DSA/tree/master/0466-count-the-repetitions) |
 | [0486-predict-the-winner](https://github.com/tanmay7-hub/DSA/tree/master/0486-predict-the-winner) |
 | [0514-freedom-trail](https://github.com/tanmay7-hub/DSA/tree/master/0514-freedom-trail) |
 | [0526-beautiful-arrangement](https://github.com/tanmay7-hub/DSA/tree/master/0526-beautiful-arrangement) |
@@ -540,6 +541,7 @@
 | [0332-reconstruct-itinerary](https://github.com/tanmay7-hub/DSA/tree/master/0332-reconstruct-itinerary) |
 | [0399-evaluate-division](https://github.com/tanmay7-hub/DSA/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/tanmay7-hub/DSA/tree/master/0433-minimum-genetic-mutation) |
+| [0466-count-the-repetitions](https://github.com/tanmay7-hub/DSA/tree/master/0466-count-the-repetitions) |
 | [0514-freedom-trail](https://github.com/tanmay7-hub/DSA/tree/master/0514-freedom-trail) |
 | [0647-palindromic-substrings](https://github.com/tanmay7-hub/DSA/tree/master/0647-palindromic-substrings) |
 | [0664-strange-printer](https://github.com/tanmay7-hub/DSA/tree/master/0664-strange-printer) |
@@ -672,6 +674,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0466-count-the-repetitions](https://github.com/tanmay7-hub/DSA/tree/master/0466-count-the-repetitions) |
 | [0647-palindromic-substrings](https://github.com/tanmay7-hub/DSA/tree/master/0647-palindromic-substrings) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/tanmay7-hub/DSA/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/tanmay7-hub/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
