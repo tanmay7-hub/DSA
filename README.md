@@ -319,6 +319,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/tanmay7-hub/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/tanmay7-hub/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3493-properties-graph](https://github.com/tanmay7-hub/DSA/tree/master/3493-properties-graph) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmay7-hub/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/tanmay7-hub/DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/tanmay7-hub/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/tanmay7-hub/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -433,6 +434,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/tanmay7-hub/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/tanmay7-hub/DSA/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/tanmay7-hub/DSA/tree/master/3393-count-paths-with-the-given-xor-value) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmay7-hub/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/tanmay7-hub/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3543-maximum-weighted-k-edge-path](https://github.com/tanmay7-hub/DSA/tree/master/3543-maximum-weighted-k-edge-path) |
 | [3665-twisted-mirror-path-count](https://github.com/tanmay7-hub/DSA/tree/master/3665-twisted-mirror-path-count) |
@@ -619,6 +621,7 @@
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/tanmay7-hub/DSA/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/tanmay7-hub/DSA/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/tanmay7-hub/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmay7-hub/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/tanmay7-hub/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/tanmay7-hub/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/tanmay7-hub/DSA/tree/master/3904-smallest-stable-index-ii) |
@@ -1193,4 +1196,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/tanmay7-hub/DSA/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmay7-hub/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
