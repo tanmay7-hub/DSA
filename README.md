@@ -419,6 +419,7 @@
 | [1931-painting-a-grid-with-three-different-colors](https://github.com/tanmay7-hub/DSA/tree/master/1931-painting-a-grid-with-three-different-colors) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanmay7-hub/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanmay7-hub/DSA/tree/master/2050-parallel-courses-iii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tanmay7-hub/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tanmay7-hub/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tanmay7-hub/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2140-solving-questions-with-brainpower](https://github.com/tanmay7-hub/DSA/tree/master/2140-solving-questions-with-brainpower) |
@@ -589,6 +590,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/tanmay7-hub/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/tanmay7-hub/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/tanmay7-hub/DSA/tree/master/1857-largest-color-value-in-a-directed-graph) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tanmay7-hub/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tanmay7-hub/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/tanmay7-hub/DSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/tanmay7-hub/DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
