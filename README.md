@@ -703,6 +703,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/tanmay7-hub/DSA/tree/master/0278-first-bad-version) |
 | [0354-russian-doll-envelopes](https://github.com/tanmay7-hub/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0456-132-pattern](https://github.com/tanmay7-hub/DSA/tree/master/0456-132-pattern) |
 | [0778-swim-in-rising-water](https://github.com/tanmay7-hub/DSA/tree/master/0778-swim-in-rising-water) |
@@ -1246,4 +1247,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tanmay7-hub/DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanmay7-hub/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
